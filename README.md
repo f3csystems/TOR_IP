@@ -2,8 +2,8 @@
 
 Automatically updated blacklist of TOR node IP addresses observed in corporate traffic.
 
-**Last updated:** 2026-12-26 18:42
-**Total active IPs:** 196
+**Last updated:** 2026-12-26 19:12
+**Total active IPs:** 195
 **Retention policy:** 30 days
 
 ## Files
